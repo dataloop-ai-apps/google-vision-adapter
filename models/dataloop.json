@@ -7,7 +7,7 @@
   "attributes": {
     "Provider": "Google",
     "Category": "Model",
-    "Deployed By": "DDOE",
+    "Deployed By": "Dataloop",
     "Media Type": ["Image"],
     "Computer Vision": ["Object Detection", "Classification"]
   },
