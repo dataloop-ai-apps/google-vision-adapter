@@ -1,7 +1,7 @@
 {
   "displayName": "Google Vision Models",
   "name": "google-vision-models",
-  "description": "Google Vision Models - Access via API to Face Detection, Label Detection, Logo Detection, Object Detection, Text Detection, Web Detection as Dataloop Models.",
+  "description": "Google Vision Models - Access via API to Face Detection, Label Detection, Logo Detection, Object Detection, Text Detection, Web Detection as DDOE Models.",
   "scope": "public",
   "version": "0.1.13",
   "attributes": {
@@ -85,7 +85,7 @@
               {
                 "type": "Json",
                 "name": "filters",
-                "description": "Dataloop Filter DQL"
+                "description": "Filter DQL"
               }
             ],
             "output": [],
