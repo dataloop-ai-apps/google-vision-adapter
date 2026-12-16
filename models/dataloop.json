@@ -85,7 +85,7 @@
               {
                 "type": "Json",
                 "name": "filters",
-                "description": "DDOE Filter DQL"
+                "description": "Filter DQL"
               }
             ],
             "output": [],
